@@ -42,4 +42,4 @@ Data-driven decision support
 
 <img width="1744" height="732" alt="Screenshot 2026-04-14 001939" src="https://github.com/user-attachments/assets/f4b9430f-f59d-48c5-bfc7-8e186f51b33f" />
 
-👉 (Yaha apne dashboard ke screenshots upload kar aur link kar)
+
